@@ -1,0 +1,42 @@
+<resources>
+
+    <string name="app_name">豫章词</string>
+
+    <string name="title_search_ganeral">搜索</string>
+    <string name="title_study_ganeral">拼音</string>
+    <string name="title_translate_ganeral">翻译</string>
+    <string name="title_mine_ganeral">我的</string>
+
+    <string name="title_search_Nam">望一眼</string>
+    <string name="title_study_Nam">听得懂</string>
+    <string name="title_translate_Nam">话不正</string>
+    <string name="title_mine_Nam">屋里</string>
+
+    <string name="title_search_Jyut">揾吓嘢</string>
+    <string name="title_study_Jyut">识讲</string>
+    <string name="title_translate_Jyut">点解</string>
+    <string name="title_mine_Jyut">屋企</string>
+
+    <string name="website">www.lancong.edu</string>
+    <string name="website_tip">电脑端访问地址：www.lancong.edu</string>
+
+    <string name="menu_change_dialect">切换方言</string>
+    <string name="menu_history">历史记录</string>
+    <string name="menu_collect">收藏</string>
+    <string name="menu_contribute">贡献词条</string>
+    <string name="menu_help">帮助和反馈</string>
+    <string name="menu_setting">设置</string>
+
+    <string name="Language_Nam">赣语 · 南昌方言</string>
+    <string name="Language_Jyut">粤语 · 广州方言</string>
+    <string name="Language_SiCuan">西南官话 · 成都方言</string>
+    <string name="Language_Dong">东北官话 · 哈尔滨方言</string>
+
+    <string name="welcome_Nam">就晓得你会来学点子什哩</string>
+    <string name="welcome_SiCuan">学习巴适得很啊</string>
+    <string name="welcome_Jyut">得闲就嚟嗰度揾吓嘢啦</string>
+    <string name="submit">提交</string>
+    <string name="please_input_sth">请输入内容</string>
+
+    <string name="demo_text_nam">nyuot6 lok6 u1 ti2 song4 man3 tien1 gong1 fung1 yu4 fo3 dui4 ceu2 mien4 gu1 su1 ceen2 wai5 hon2 san1 sii5 ya5 pon5 zung1 sen1 tau3 kak6 con2</string>
+</resources>

@@ -1,0 +1,25 @@
+// Retrofit 请求模板（仅供学习参考，不参与编译）
+
+// 替换示例：
+// - <调用函数>：如 getUserInfo()
+// - <参数列表>：如 userId
+// - <响应类型>：如 UserInfoResponse
+
+RetrofitClient.api.<调用函数>(<参数列表>).enqueue(object : Callback<<响应类型>> {
+    override fun onResponse(call: Call<<响应类型>>, response: Response<<响应类型>>) {
+        if (response.isSuccessful) {
+            val data = response.body()
+            if (data != null) {
+                // TODO: 成功处理
+            } else {
+                // TODO: 数据为 null 的处理
+            }
+        } else {
+            // TODO: 响应失败
+        }
+    }
+
+    override fun onFailure(call: Call<<响应类型>>, t: Throwable) {
+        // TODO: 异常处理
+    }
+})

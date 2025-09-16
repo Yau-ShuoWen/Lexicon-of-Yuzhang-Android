@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/title_search_Nam" />
+
+    <item
+        android:id="@+id/navigation_study"
+        android:icon="@drawable/ic_book"
+        android:title="@string/title_study_Nam" />
+
+    <item
+        android:id="@+id/navigation_pronunciation"
+        android:icon="@drawable/ic_translate"
+        android:title="@string/title_translate_Nam" />
+
+    <item
+        android:id="@+id/navigation_mine"
+        android:icon="@drawable/ic_mine"
+        android:title="@string/title_mine_Nam" />
+
+</menu>

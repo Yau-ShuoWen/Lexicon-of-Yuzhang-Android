@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_search">
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.example.lancong.ui.search.SearchFragment"
+        android:label="@string/title_search_Nam"
+        tools:layout="@layout/fragment_search" />
+
+    <fragment
+        android:id="@+id/navigation_study"
+        android:name="com.example.lancong.ui.study.StudyFragment"
+        android:label="@string/title_study_Nam"
+        tools:layout="@layout/fragment_study" />
+
+    <fragment
+        android:id="@+id/navigation_pronunciation"
+        android:name="com.example.lancong.ui.pronunciation.PronunciationFragment"
+        android:label="@string/title_translate_Nam"
+        tools:layout="@layout/fragment_pronunciation" />
+
+    <fragment
+        android:id="@+id/navigation_mine"
+        android:name="com.example.lancong.ui.mine.MineFragment"
+        android:label="@string/title_mine_Nam"
+        tools:layout="@layout/fragment_mine">
+<!--        <action-->
+<!--            android:id="@+id/action_mine_to_changeDialect"-->
+<!--            app:destination="@id/changeDialectFragment" />-->
+    </fragment>
+
+<!--    <fragment-->
+<!--        android:id="@+id/changeDialectFragment"-->
+<!--        android:name="com.example.lancong.ui.mine.ChangeDialectFragment"-->
+<!--        android:label="fragment_change_dialect"-->
+<!--        tools:layout="@layout/fragment_change_dialect" />-->
+</navigation>

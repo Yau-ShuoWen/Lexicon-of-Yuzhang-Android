@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- 聊天   https://chatgpt.com/c/6800b515-7fa8-8005-9c37-ef80e83c9850-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="0dp"
+    android:background="?attr/backgroundSoft">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/Choose_Nam"
+            style="@style/MenuItemStyle"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@mipmap/namchang_logo"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/Language_Nam"
+                android:layout_marginStart="16dp" />
+
+            <ImageView
+                android:id="@+id/Nam_choosed"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_book"
+                app:tint="@color/transparent"/>
+
+        </LinearLayout>
+
+        <!-- 历史记录 -->
+        <LinearLayout
+            android:id="@+id/choose_SiCuan"
+            style="@style/MenuItemStyle"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@mipmap/chengdu_logo"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/Language_SiCuan"
+                android:layout_marginStart="16dp"/>
+
+            <ImageView
+                android:id="@+id/SiCuan_choosed"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_book"
+                app:tint="@color/transparent"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/choose_Jyut"
+            style="@style/MenuItemStyle"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:contentDescription=""
+                android:src="@mipmap/guangdong_logo" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/Language_Jyut"
+                android:layout_marginStart="16dp"/>
+
+            <ImageView
+                android:id="@+id/Jyut_choosed"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_book"
+                app:tint="@color/transparent"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/choose_GR"
+            style="@style/MenuItemStyle"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:contentDescription=""
+                android:src="@drawable/ic_notifications_black_24dp"
+                app:tint="@color/transparent"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/Language_Dong"
+                android:layout_marginStart="16dp"/>
+
+            <ImageView
+                android:id="@+id/GR_choosed"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_book"
+                app:tint="@color/transparent"
+                />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

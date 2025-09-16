@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--   参考：https://chatgpt.com/c/6800faf2-e284-8005-8a93-6ba4d031644f  -->
+    <attr name="backgroundSoft" format="reference|color" />
+</resources>
